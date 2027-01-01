@@ -10,7 +10,7 @@
     "screenshots": "bun scripts/screenshots/capture.js"
   },
   "devDependencies": {
-    "fuse.js": "7.1.0",
+    "fuse.js": "7.5.0",
     "playwright-core": "1.63.0",
     "sortablejs": "1.15.6"
   }
