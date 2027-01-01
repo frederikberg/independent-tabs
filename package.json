@@ -12,6 +12,6 @@
   "devDependencies": {
     "fuse.js": "7.1.0",
     "playwright-core": "1.63.0",
-    "sortablejs": "1.15.6"
+    "sortablejs": "1.15.7"
   }
 }
