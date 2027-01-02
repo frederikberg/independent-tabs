@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.13.1] - 2027-01-02
+
+### Changed
+
+- Quick search ranks with Fuse.js 7.5, which corrects how long titles and the weights of title, name and address count, so the order of some results changes
+
+### Fixed
+
+- A drag in the list can no longer freeze the browser in rare cases (SortableJS 1.15.7)
+
 ## [1.13.0] - 2026-11-17
 
 ### Added

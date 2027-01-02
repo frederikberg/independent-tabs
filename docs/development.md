@@ -18,7 +18,7 @@ Branded Chrome and Edge ignore `--load-extension`, so the browser tests and the 
 
 ## Vendored libraries
 
-SortableJS and Fuse.js are dev dependencies; the built files at the repository root are copies of them. `bun run vendor` refreshes the copies, and the pull-request checks fail when the committed ones differ. A Renovate update for either library therefore needs `bun run vendor` and a push to its branch.
+SortableJS and Fuse.js are dev dependencies; the built files at the repository root are made from them: SortableJS as it is, Fuse.js, which ships modules only, wrapped so that a plain script gets the global `Fuse`. `bun run vendor` writes them, and the pull-request checks fail when the committed ones differ. A Renovate update for either library therefore needs `bun run vendor` and a push to its branch.
 
 ## Screenshots
 
